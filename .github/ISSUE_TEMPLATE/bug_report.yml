@@ -38,6 +38,7 @@ body:
         - Python — Pandas
         - Python — Celery
         - Python — Streamlit
+        - Python _ AI agent / MCP / RAG
         - Other
     validations:
       required: true
